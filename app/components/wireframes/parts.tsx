@@ -19,8 +19,10 @@ export const C = {
   ink: '#1F2328',
   body: '#3F4550',
   muted: '#5B6270',
-  soft: '#7A8290',
-  faint: '#8A9099',
+  // soft and faint label text: darkened from the design file (#7A8290, #8A9099)
+  // to meet WCAG AA 4.5:1 on white.
+  soft: '#636A77',
+  faint: '#6B7280',
   frame: '#D6D9DE',
   line: '#DDE1E6',
   lineSoft: '#E5E7EB',

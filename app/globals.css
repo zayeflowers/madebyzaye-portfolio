@@ -45,11 +45,14 @@
   --ink-70: rgba(0, 0, 0, 0.62);
   --ink-65: rgba(0, 0, 0, 0.65);
   --ink-60: rgba(0, 0, 0, 0.6);
-  --ink-55: rgba(0, 0, 0, 0.55);
-  --ink-50: rgba(0, 0, 0, 0.5);
-  --ink-45: rgba(0, 0, 0, 0.45);
-  --ink-42: rgba(0, 0, 0, 0.42);
-  --ink-40: rgba(0, 0, 0, 0.4);
+  /* Secondary text tokens. Their names are historical: each is floored at the
+     alpha that still meets WCAG AA (4.5:1) for small text on both white and
+     cream, which is 0.58. Don't lower them. */
+  --ink-55: rgba(0, 0, 0, 0.6);
+  --ink-50: rgba(0, 0, 0, 0.6);
+  --ink-45: rgba(0, 0, 0, 0.6);
+  --ink-42: rgba(0, 0, 0, 0.58);
+  --ink-40: rgba(0, 0, 0, 0.58);
 
   --paper-70: rgba(255, 255, 255, 0.7);
   --paper-60: rgba(255, 255, 255, 0.6);
@@ -422,6 +425,11 @@
     color: var(--black);
   }
 
+  /* On black, the brand red is only 3.6:1; this lighter red passes AA. */
+  .link-red--light {
+    color: #ff6b5e;
+  }
+
   .link-red--light:hover {
     color: var(--white);
   }
@@ -715,6 +723,37 @@
 
   .animate-rise {
     animation: rise 0.6s ease both;
+  }
+
+  /* Keyboard focus: a dark ring with a white halo reads on white, cream,
+     red and black bands alike. Mouse clicks don't trigger it. */
+  :focus-visible {
+    outline: 2px solid #000;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 5px #fff;
+  }
+
+  /* <main> takes focus from the skip link; the ring there would frame the page. */
+  main:focus-visible {
+    outline: none;
+    box-shadow: none;
+  }
+
+  .skip-link {
+    position: absolute;
+    left: 16px;
+    top: -100px;
+    z-index: 100;
+    padding: 12px 18px;
+    border-radius: 999px;
+    background: #000;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  .skip-link:focus {
+    top: 16px;
   }
 
   @media (prefers-reduced-motion: reduce) {
