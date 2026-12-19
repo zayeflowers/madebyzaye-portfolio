@@ -34,12 +34,11 @@ const ENGAGEMENTS: Engagement[] = [
   {
     company: 'Catalyst Social',
     logo: '/catalyst/logo.png',
-    kicker: 'Community build · 2026',
+    kicker: 'Community · 2026',
     description:
-      'Small founder dinners in Baltimore and DC, co-founded with Nykee and Curtis. I designed and built the site with Claude Code on Vercel: the seating-chart story, a Tally application flow with automatic acknowledgments, and text-message invites now in testing.',
-    href: 'https://www.thecatalystsocial.com',
-    linkLabel: 'Visit thecatalystsocial.com',
-    external: true,
+      'Small founder dinners in Baltimore and DC. I designed and built the site with Claude Code on Vercel: the seating-chart story, a Tally application flow with automatic acknowledgments, and text-message invites now in testing.',
+    href: '/work/catalyst-social',
+    linkLabel: 'View case study',
   },
   {
     company: 'Before Us',

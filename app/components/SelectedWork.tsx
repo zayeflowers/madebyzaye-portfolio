@@ -30,13 +30,12 @@ const PROJECTS: WorkCardProps[] = [
 
 const BUILDS: WorkCardProps[] = [
   {
-    kicker: 'Community build · 2026',
+    kicker: 'Community · 2026',
     title: 'Catalyst Social',
     description: 'Founder dinners in Baltimore and DC. Sit next to someone you should know.',
-    href: 'https://www.thecatalystsocial.com',
+    href: '/work/catalyst-social',
     imageSrc: '/catalyst/home.jpg',
     imageHeight: 'short',
-    external: true,
   },
 ];
 
