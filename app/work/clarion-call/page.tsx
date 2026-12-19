@@ -6,10 +6,52 @@ import CaseStudyHero from '../../components/CaseStudyHero';
 import Figure from '../../components/Figure';
 import Prose from '../../components/Prose';
 import NextProject from '../../components/NextProject';
+import BuiltWith, { Tool } from '../../components/BuiltWith';
 
 const SITE_URL = 'https://www.clarioncallbaltimore.org';
 
-const TOOLS = ['Eleventy', 'Sanity', 'Vercel', 'Leaflet', 'Resend', 'Claude Code'];
+const TOOLS: Tool[] = [
+  {
+    name: 'Sanity',
+    href: 'https://www.sanity.io/',
+    use: 'The content system organizers use to edit page text, resources, events and newsletters, with an editing guide written for them.',
+  },
+  {
+    name: 'Eleventy',
+    href: 'https://www.11ty.dev/',
+    use: 'Builds plain, fast HTML from the Sanity content on every publish, so visitors never load the CMS.',
+  },
+  {
+    name: 'Vercel',
+    href: 'https://vercel.com/',
+    use: 'Hosting, automatic rebuilds when content is published, and the serverless functions behind the forms and map.',
+  },
+  {
+    name: 'Resend',
+    href: 'https://resend.com/',
+    use: 'Emails every form submission (newsletter, volunteer, organization sign-up, contact, events) to the coalition.',
+  },
+  {
+    name: 'Leaflet & OpenStreetMap',
+    href: 'https://leafletjs.com/',
+    use: 'The “Find places near you” map, loaded only when someone opens it.',
+  },
+  {
+    name: 'U.S. Census Geocoder',
+    href: 'https://geocoding.geo.census.gov/',
+    use: 'Turns addresses into map pins at build time, and a typed address into a location, with no keys and nothing stored.',
+  },
+  {
+    name: 'Google Analytics',
+    href: 'https://marketingplatform.google.com/about/analytics/',
+    use: 'Traffic measurement for the site.',
+  },
+  {
+    name: 'Claude Code',
+    href: 'https://www.claude.com/product/claude-code',
+    use: 'My AI coding partner for building the site.',
+  },
+];
 
 const ROLE = [
   'Digital strategy',
@@ -84,7 +126,7 @@ export default function ClarionCall() {
         meta={[
           { label: 'Role', value: 'Chief Digital Officer' },
           { label: 'Timeline', value: 'Oct 2026 – present' },
-          { label: 'Tools', value: TOOLS.join(', ') },
+          { label: 'Tools', value: TOOLS.map((tool) => tool.name).join(', ') },
           {
             label: 'Site',
             value: (
@@ -199,7 +241,9 @@ export default function ClarionCall() {
           gatherings from organizations in the network, with a month and list view, a
           topic filter and a free-events-only option. Organizations can submit their own
           events, so the calendar grows with the coalition instead of depending on one
-          person.
+          person. Each submission arrives as an unpublished draft for an editor to review,
+          and the submitter&apos;s contact details go only to the team, never onto the public
+          page.
         </p>
       </Prose>
 
@@ -250,7 +294,9 @@ export default function ClarionCall() {
         </p>
       </Prose>
 
-      <section className="gutter pb-[76px] max-sm:pb-[40px]">
+      <BuiltWith tools={TOOLS} />
+
+      <section className="gutter pt-[56px] pb-[76px] max-sm:pt-[32px] max-sm:pb-[40px]">
         <div className="measure mx-auto flex gap-3 max-sm:gap-[10px] max-sm:flex-col">
           <a
             className="pill pill--dark"

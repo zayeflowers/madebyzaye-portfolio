@@ -6,18 +6,56 @@ import CaseStudyHero from '../../components/CaseStudyHero';
 import Figure from '../../components/Figure';
 import Prose from '../../components/Prose';
 import NextProject from '../../components/NextProject';
+import BuiltWith, { Tool } from '../../components/BuiltWith';
 
 const SITE_URL = 'https://www.thecatalystsocial.com';
 
-const TOOLS = [
-  'Next.js',
-  'Tailwind CSS',
-  'Vercel',
-  'Neon Postgres',
-  'Tally',
-  'Twilio',
-  'Resend',
-  'Claude Code',
+const TOOLS: Tool[] = [
+  {
+    name: 'Next.js & TypeScript',
+    href: 'https://nextjs.org/',
+    use: 'The public site, the member RSVP pages and the founders’ admin app, in one codebase.',
+  },
+  {
+    name: 'Tailwind CSS',
+    href: 'https://tailwindcss.com/',
+    use: 'The design tokens (colors, type, spacing) and every layout, with a living brand reference page.',
+  },
+  {
+    name: 'Vercel',
+    href: 'https://vercel.com/',
+    use: 'Hosting, preview deploys, analytics and the daily job that sends reminders and venue details.',
+  },
+  {
+    name: 'Tally',
+    href: 'https://tally.so/',
+    use: 'The waitlist application. A webhook turns each submission into a member record.',
+  },
+  {
+    name: 'Neon Postgres & Drizzle',
+    href: 'https://neon.tech/',
+    use: 'The database of members, dinners, invites and every message sent.',
+  },
+  {
+    name: 'Twilio',
+    href: 'https://www.twilio.com/',
+    use: 'Text invites, YES/NO replies, reminders and STOP handling, held in dry-run mode until carrier approval.',
+  },
+  {
+    name: 'Resend',
+    href: 'https://resend.com/',
+    use: 'Application acknowledgments and email RSVPs for members who haven’t opted into texts.',
+  },
+  {
+    name: 'Vitest, Playwright & axe',
+    href: 'https://playwright.dev/',
+    use: 'Unit, component and end-to-end tests, plus automated accessibility and keyboard checks.',
+  },
+  {
+    name: 'Claude Code',
+    href: 'https://www.claude.com/product/claude-code',
+    use: 'My AI coding partner for building the site and the messaging system.',
+  },
 ];
 
 const ROLE = [
@@ -92,7 +130,7 @@ export default function CatalystSocial() {
         meta={[
           { label: 'Role', value: 'Product Designer' },
           { label: 'Timeline', value: 'Nov 2026 – present' },
-          { label: 'Tools', value: TOOLS.join(', ') },
+          { label: 'Tools', value: TOOLS.map((tool) => tool.name).join(', ') },
           {
             label: 'Site',
             value: (
@@ -295,7 +333,9 @@ export default function CatalystSocial() {
         </p>
       </Prose>
 
-      <section className="gutter pb-[76px] max-sm:pb-[40px]">
+      <BuiltWith tools={TOOLS} />
+
+      <section className="gutter pt-[56px] pb-[76px] max-sm:pt-[32px] max-sm:pb-[40px]">
         <div className="measure mx-auto flex gap-3 max-sm:gap-[10px] max-sm:flex-col">
           <a
             className="pill pill--dark"
