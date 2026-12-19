@@ -42,6 +42,14 @@ const Footer: React.FC = () => {
             <Link href="/now" className="transition-colors hover:text-white">
               Now
             </Link>
+            <span aria-hidden="true">·</span>
+            <Link href="/resume" className="transition-colors hover:text-white">
+              Resume
+            </Link>
+            <span aria-hidden="true">·</span>
+            <Link href="/accessibility" className="transition-colors hover:text-white">
+              Accessibility
+            </Link>
           </div>
           <div>© {new Date().getFullYear()} Made By Zaye</div>
         </div>
