@@ -29,17 +29,15 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Made By Zaye",
-  description: "Lead Product Designer using AI to build tools that feel",
+  // Every route sets its own title; the template appends the site name.
+  title: {
+    default: "Made By Zaye · Zaye Flowers, product design leader",
+    template: "%s · Made By Zaye",
+  },
+  description: "Product designer and builder making technology that connects people to information, institutions and each other",
   robots: {
-    index: false,
-    follow: false,
-    nocache: true,
-    googleBot: {
-      index: false,
-      follow: false,
-      noimageindex: true,
-    },
+    index: true,
+    follow: true,
   },
   icons: {
     icon: [
@@ -61,7 +59,7 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://madebyzaye.com',
     title: 'Made By Zaye',
-    description: 'Lead Product Designer using AI to build tools that feel',
+    description: 'Product designer and builder making technology that connects people to information, institutions and each other',
     siteName: 'Made By Zaye',
     images: [
       {
@@ -75,7 +73,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Made By Zaye',
-    description: 'Lead Product Designer using AI to build tools that feel',
+    description: 'Product designer and builder making technology that connects people to information, institutions and each other',
     images: ['https://madebyzaye.com/og-image-v2.png'],
   },
 };

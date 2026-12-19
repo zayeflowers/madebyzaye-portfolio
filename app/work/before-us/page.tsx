@@ -79,7 +79,7 @@ export default function BeforeUs() {
         logoSrc="/beforeus/app-icon.svg"
         logoIsIcon
         meta={[
-          { label: 'Role', value: 'Owner, Creative Technologist' },
+          { label: 'Role', value: 'Founder, Product Designer & Builder' },
           { label: 'Timeline', value: 'Roughly three months, concept to submission' },
           {
             label: 'Status',

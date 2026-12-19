@@ -9,24 +9,24 @@ const WHAT_I_DO = [
     description: "Crafting intuitive, scalable experiences rooted in empathy and systems thinking.",
   },
   {
-    title: "Frontend w/ AI",
-    description: "Building modern interfaces with React / Next.js and AI tools like Cursor and Claude.",
+    title: "Accessible, Plain-Language Design",
+    description: "Plain words and WCAG 2.2 accessibility, so products work for everyone, including people in a hard moment.",
   },
   {
-    title: "AI Experiments",
-    description: "Prototyping with generative tools to unlock new creative workflows.",
+    title: "Frontend with AI",
+    description: "Prototyping and shipping real products with React / Next.js and AI tools like Cursor and Claude Code.",
+  },
+  {
+    title: "Responsible AI",
+    description: "Human review and content checks built in, like the step that caught misquotes in Before Us's AI-generated library.",
   },
   {
     title: "Product Thinking",
-    description: "Balancing strategy and execution to launch apps like Before Us.",
+    description: "Balancing strategy and execution to launch products like Before Us and Catalyst Social.",
   },
   {
     title: "Creative Direction",
     description: "Shaping visual identity and storytelling across product, brand, and motion design.",
-  },
-  {
-    title: "Prototyping & Handoff",
-    description: "Rapid prototyping and dev-ready specs using Figma, Cursor, and modern toolchains.",
   },
 ];
 

@@ -15,12 +15,38 @@ const BLOCKS: NowBlock[] = [
     label: 'Building',
     items: [
       <>
-        <strong>Before Us</strong> is out, shipped to the App Store, now watching how
-        people actually use it
+        <Link href="/work/catalyst-social">
+          <strong>Catalyst Social</strong>
+        </Link>
+        : getting ready for the first founder dinners on January 13 and 27 in
+        Baltimore and DC. The waitlist is open, and text-message invites are built and
+        waiting on carrier approval
       </>,
       <>
-        Rolling the new visual identity across{' '}
-        <Link href="/">madebyzaye.com</Link>
+        <Link href="/work/clarion-call">
+          <strong>Clarion Call Baltimore</strong>
+        </Link>
+        : keeping the community resource directory and events calendar current with
+        the coalition&apos;s organizers
+      </>,
+      <>
+        <Link href="/work/before-us">
+          <strong>Before Us</strong>
+        </Link>{' '}
+        is live on the App Store; now watching how people actually use it
+      </>,
+      <>
+        Refocusing <Link href="/">madebyzaye.com</Link> on civic, community and
+        AI work
+      </>,
+    ],
+  },
+  {
+    label: 'Looking for',
+    items: [
+      <>
+        Civic, public-interest and mission-driven product design roles.{' '}
+        <Link href="/contact">Get in touch</Link>
       </>,
     ],
   },
@@ -55,6 +81,7 @@ const BLOCKS: NowBlock[] = [
         </a>
       </>,
       <>Expanding this site with a writing section</>,
+      <>An accessibility pass on this site, and an accessible HTML version of my resume</>,
     ],
   },
 ];
@@ -69,7 +96,7 @@ export default function NowPage() {
           redPeriod
           lede="A living update of what I'm building, exploring, and learning."
         />
-        <p className="micro-label mt-[24px]">Last updated · August 2026</p>
+        <p className="micro-label mt-[24px]">Last updated · December 2026</p>
       </div>
 
       <section className="gutter pb-[76px] max-sm:pb-[40px]">

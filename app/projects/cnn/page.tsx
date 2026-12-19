@@ -23,7 +23,7 @@ export default function CNNProject() {
         logoSrc="/cnn.svg"
         meta={[
           { label: 'Role', value: 'Senior Product Designer' },
-          { label: 'Timeline', value: 'Dec 2019 – Nov 2020' },
+          { label: 'Timeline', value: 'Dec 2019 – Jan 2021' },
           { label: 'Tools', value: 'Sketch, Figma, Miro, Abstract, Jira, Zeplin, Fullstory' },
         ]}
       />

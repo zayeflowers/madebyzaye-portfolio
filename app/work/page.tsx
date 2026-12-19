@@ -23,6 +23,24 @@ interface Engagement {
 
 const ENGAGEMENTS: Engagement[] = [
   {
+    company: 'Clarion Call Baltimore',
+    logo: '/clarion/wordmark.png',
+    kicker: 'Nonprofit · 2026',
+    description:
+      'Chief Digital Officer for a Baltimore community coalition rooted in Black and Pan-Afrikan unity. I designed and built its resource hub: 173 resources in 15 categories with search and a map, a shared events calendar, and a content system the organizers keep current themselves.',
+    href: '/work/clarion-call',
+    linkLabel: 'View case study',
+  },
+  {
+    company: 'Catalyst Social',
+    logo: '/catalyst/logo.png',
+    kicker: 'Startup · 2026',
+    description:
+      'Small founder dinners in Baltimore and DC. I designed and built the site with Claude Code on Vercel: the seating-chart story, a Tally application flow with automatic acknowledgments, and text-message invites now in testing.',
+    href: '/work/catalyst-social',
+    linkLabel: 'View case study',
+  },
+  {
     company: 'Before Us',
     logo: '/beforeus/app-icon.svg',
     kicker: 'Product · 2026',
@@ -87,7 +105,7 @@ export default function Work() {
           eyebrow="Work"
           title="Twelve years of shipped work"
           redPeriod
-          lede="I lead product design across finance, insurance, hospitality, and media, from AI-powered tools to large-scale claims systems. Always focused on building experiences that feel intuitive and useful."
+          lede="Products that help people make sense of public information, get to the help they need and find each other: election coverage, community resource directories, legally complex forms and AI tools with a human in the loop."
         />
       </div>
 

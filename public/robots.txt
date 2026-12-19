@@ -1,8 +1,9 @@
-# Block all crawlers, search engines included.
+# Search engines may index the site.
 User-agent: *
-Disallow: /
+Allow: /
 
-# Named again for AI crawlers, so the block holds even if the rule above changes.
+# AI training crawlers stay blocked. Each is named on its own so the block
+# holds regardless of the rule above.
 User-agent: GPTBot
 Disallow: /
 
@@ -17,3 +18,5 @@ Disallow: /
 
 User-agent: PerplexityBot
 Disallow: /
+
+Sitemap: https://madebyzaye.com/sitemap.xml

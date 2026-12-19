@@ -42,7 +42,13 @@ const Wireframes: React.FC<WireframesProps> = ({
       {title && <div className="micro-label mb-[18px]">{title}</div>}
 
       <figure className="frame">
-        <div className="bg-[color:var(--cream)] overflow-x-auto">
+        {/* Focusable so keyboard users can scroll it with the arrow keys. */}
+        <div
+          className="bg-[color:var(--cream)] overflow-x-auto"
+          tabIndex={0}
+          role="region"
+          aria-label={title ?? caption ?? 'Wireframes'}
+        >
           {/* w-max + mx-auto: centres a row that fits, scrolls one that doesn't
               (auto margins resolve to 0 on overflow, so nothing goes unreachable). */}
           <div className="flex items-start gap-[28px] max-sm:gap-[18px] p-[28px] max-sm:p-[18px] w-max mx-auto">

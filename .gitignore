@@ -42,3 +42,9 @@ next-env.d.ts
 
 # ...except the example, which is safe to commit
 !.env.example
+
+# SSH keys (never commit)
+zayeflowers@gmail.com
+zayeflowers@gmail.com.pub
+*.pem
+id_*

@@ -6,6 +6,22 @@ import WorkCard, { WorkCardProps } from './WorkCard';
 
 const PROJECTS: WorkCardProps[] = [
   {
+    kicker: 'Startup · 2026',
+    title: 'Catalyst Social',
+    description: 'Founder dinners in Baltimore and DC. Sit next to someone you should know.',
+    href: '/work/catalyst-social',
+    imageSrc: '/catalyst/home.jpg',
+  },
+  {
+    kicker: 'Nonprofit · 2026',
+    title: 'Clarion Call Baltimore',
+    description: 'A community resource hub organizers keep current themselves.',
+    href: '/work/clarion-call',
+    imageSrc: '/clarion/logo.png',
+    contain: true,
+    plate: 'white',
+  },
+  {
     kicker: 'Insurance · 2024',
     title: 'GEICO',
     description: 'Injury intake, redesigned around the moment people need it most.',
@@ -19,13 +35,6 @@ const PROJECTS: WorkCardProps[] = [
     href: '/projects/cnn',
     imageSrc: '/casestudy2.jpg',
   },
-  {
-    kicker: 'Enterprise UX · 2023',
-    title: 'US Bank',
-    description: 'One system across a fragmented product estate.',
-    href: '/projects/us-bank',
-    imageSrc: '/casestudy1.jpg',
-  },
 ];
 
 const SelectedWork: React.FC = () => {
@@ -33,7 +42,7 @@ const SelectedWork: React.FC = () => {
     <section id="work" className="band-red section">
       <SectionHeading title="Selected work" tone="light" />
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-[28px]">
+      <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 sm:gap-[28px]">
         {PROJECTS.map((project) => (
           <WorkCard key={project.title} {...project} />
         ))}
