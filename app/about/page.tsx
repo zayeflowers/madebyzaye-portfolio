@@ -32,7 +32,7 @@ export default function About() {
       <div className="gutter pt-[72px] pb-[48px] max-sm:pt-[34px] max-sm:pb-[28px]">
         <PageHeading
           eyebrow="About"
-          title="Create what I wish existed"
+          title="Design with purpose. Build for impact"
           redPeriod
           lede="I'm Zaye Flowers, a product design leader and creative technologist in the Baltimore and DC area. I design and build technology that connects people to information, institutions and each other."
           actions={
@@ -56,7 +56,7 @@ export default function About() {
         <div className="prose-zaye measure">
           <p>
             My work in design and technology has been driven by a simple philosophy:
-            create what I wish existed. Over twelve years I&apos;ve designed products at
+            design with purpose, build for impact. Over twelve years I&apos;ve designed products at
             CNN, GEICO, IHG and Publicis Sapient, from election coverage during the 2020
             presidential race to injury claims for people in a hard moment.
           </p>
