@@ -21,16 +21,8 @@ interface Engagement {
   markOnly?: boolean;
 }
 
+// Featured work, in the same order as the homepage.
 const ENGAGEMENTS: Engagement[] = [
-  {
-    company: 'Clarion Call Baltimore',
-    logo: '/clarion/wordmark.png',
-    kicker: 'Nonprofit · 2026',
-    description:
-      'Chief Digital Officer for a Baltimore community coalition rooted in Black and Pan-Afrikan unity. I designed and built its resource hub: 173 resources in 15 categories with search and a map, a shared events calendar, and a content system the organizers keep current themselves.',
-    href: '/work/clarion-call',
-    linkLabel: 'View case study',
-  },
   {
     company: 'Catalyst Social',
     logo: '/catalyst/logo.png',
@@ -38,6 +30,15 @@ const ENGAGEMENTS: Engagement[] = [
     description:
       'Small founder dinners in Baltimore and DC. I designed and built the site with Claude Code on Vercel: the seating-chart story, a Tally application flow with automatic acknowledgments, and text-message invites now in testing.',
     href: '/work/catalyst-social',
+    linkLabel: 'View case study',
+  },
+  {
+    company: 'Clarion Call Baltimore',
+    logo: '/clarion/wordmark.png',
+    kicker: 'Nonprofit · 2026',
+    description:
+      'Chief Digital Officer for a Baltimore community coalition rooted in Black and Pan-Afrikan unity. I designed and built its resource hub: 173 resources in 15 categories with search and a map, a shared events calendar, and a content system the organizers keep current themselves.',
+    href: '/work/clarion-call',
     linkLabel: 'View case study',
   },
   {
@@ -55,17 +56,8 @@ const ENGAGEMENTS: Engagement[] = [
     logo: '/geico.svg',
     kicker: 'Insurance · 2024–2026',
     description:
-      'Redesigning critical insurance workflows across mobile and desktop. I lead UX design for the Injury Intake experience, drive KPI improvements, and collaborate across design, product, and engineering to reduce friction and improve conversions at scale.',
+      'A legally complex form for people in a hard moment. I led UX for digital Injury Intake: plain language for unfamiliar legal terms, asking only what applies, and state-specific no-fault forms in five states. Completion rose from 25.8% to 30.2%.',
     href: '/projects/geico',
-    linkLabel: 'View case study',
-  },
-  {
-    company: 'Publicis Sapient',
-    logo: '/publicissapient.svg',
-    kicker: 'Enterprise UX · 2021–2023',
-    description:
-      'Contributed to digital transformation work for clients like U.S. Bank, Goldman Sachs, and Comcast. Focused on small business tools and early AI features, bringing a user-first lens to highly regulated, data-driven environments.',
-    href: '/projects/us-bank',
     linkLabel: 'View case study',
   },
   {
@@ -77,21 +69,39 @@ const ENGAGEMENTS: Engagement[] = [
     href: '/projects/cnn',
     linkLabel: 'View case study',
   },
+];
+
+interface MoreItem {
+  company: string;
+  kicker: string;
+  description: string;
+  href: string;
+  linkLabel: string;
+}
+
+// Earlier work: text rows, no logos, so the featured work leads.
+const MORE_WORK: MoreItem[] = [
+  {
+    company: 'U.S. Bank · Publicis Sapient',
+    kicker: 'Financial services · 2021–2023',
+    description:
+      'Small-business digital banking concepts, from journeys and interaction models to tested prototypes. Also delivered experience strategy for Goldman Sachs, Wells Fargo and Comcast.',
+    href: '/projects/us-bank',
+    linkLabel: 'View case study',
+  },
   {
     company: 'IHG',
-    logo: '/ihg.svg',
     kicker: 'Hospitality · 2018–2019',
     description:
-      'I led UX efforts to streamline the booking experience across desktop and mobile. Working closely with Product and Engineering, I helped simplify user flows, reduce friction, and align the design system across brands.',
+      'Price transparency on the booking page: showing the nightly rate, taxes and fees up front lifted booking conversion 6%.',
     href: '/projects/ihg',
     linkLabel: 'View case study',
   },
   {
     company: 'Thinkful',
-    logo: '/thinkful.png',
     kicker: 'Mentorship · 2019–2023',
     description:
-      'Mentored 10+ aspiring designers through portfolio reviews, mock interviews, and job search prep. Helped 85% land roles while building confidence, clarity, and design craft in a fast-moving remote learning environment.',
+      'Mentored 25+ aspiring product designers through portfolio reviews, mock interviews and job search prep.',
     href: '/interview',
     linkLabel: 'Read the interview',
   },
@@ -112,7 +122,7 @@ export default function Work() {
       <BlackBar />
 
       <section className="section band-cream">
-        <SectionHeading title="Work" />
+        <SectionHeading title="Featured" />
 
         <div className="flex flex-col">
           {ENGAGEMENTS.map((item) => (
@@ -168,6 +178,33 @@ export default function Work() {
             </article>
           ))}
         </div>
+      </section>
+
+      <section className="section" aria-labelledby="more-work">
+        <h2 id="more-work" className="display t-md mb-[38px] max-sm:mb-[20px]">
+          More work
+        </h2>
+
+        <ul className="flex flex-col">
+          {MORE_WORK.map((item) => (
+            <li
+              key={item.company}
+              className="grid grid-cols-1 lg:grid-cols-[240px_1fr] gap-x-[56px] gap-y-[10px] items-baseline border-t border-[color:var(--hair-strong)] last:border-b py-[28px] max-sm:py-[20px]"
+            >
+              <div>
+                <h3 className="text-[19px] font-semibold leading-[1.3]">{item.company}</h3>
+                <span className="kicker text-[color:var(--ink-40)] block mt-[6px]">{item.kicker}</span>
+              </div>
+              <div>
+                <p className="body-copy-sm max-w-[64ch]">{item.description}</p>
+                <Link href={item.href} className="link-red mt-[14px]">
+                  {item.linkLabel}
+                  <span aria-hidden="true">→</span>
+                </Link>
+              </div>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <ExperienceList meta="Roles" />
