@@ -74,7 +74,7 @@ export default function About() {
                 <strong>Catalyst Social</strong>
               </Link>
               , small dinners that seat founders and operators in Baltimore and DC next to
-              people they should know. I&apos;m a co-founder and built the site and the
+              people they should know. I&apos;m the product designer, and I built the site and the
               system that runs the dinners.
             </li>
             <li>

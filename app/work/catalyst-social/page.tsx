@@ -90,7 +90,7 @@ export default function CatalystSocial() {
         summary="Small dinners for founders and operators in Baltimore and DC, seated on purpose. I designed the brand and the experience, and built the site and the system that runs the dinners."
         logoSrc="/catalyst/logo.png"
         meta={[
-          { label: 'Role', value: 'Co-founder, design and build' },
+          { label: 'Role', value: 'Product Designer' },
           { label: 'Timeline', value: 'Nov 2026 – present' },
           { label: 'Tools', value: TOOLS.join(', ') },
           {

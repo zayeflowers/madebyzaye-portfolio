@@ -11,7 +11,7 @@ export interface ExperienceRow {
 }
 
 export const EXPERIENCE: ExperienceRow[] = [
-  { period: '2026 – NOW', role: 'Co-founder', company: 'Catalyst Social' },
+  { period: '2026 – NOW', role: 'Product Designer', company: 'Catalyst Social' },
   { period: '2026 – NOW', role: 'Chief Digital Officer', company: 'Clarion Call Baltimore' },
   { period: 'SEPT 2026 – NOW', role: 'Founder, Product Designer & Builder', company: 'FEZ Media' },
   { period: '2024 – 2026', role: 'Product Design Lead', company: 'GEICO' },
