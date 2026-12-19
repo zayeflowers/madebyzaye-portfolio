@@ -29,7 +29,11 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Made By Zaye",
+  // Every route sets its own title; the template appends the site name.
+  title: {
+    default: "Made By Zaye · Zaye Flowers, product design leader",
+    template: "%s · Made By Zaye",
+  },
   description: "Product designer and builder making technology that connects people to information, institutions and each other",
   robots: {
     index: false,
