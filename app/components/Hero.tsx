@@ -19,7 +19,7 @@ const Hero: React.FC = () => {
     <section className="gutter pt-[88px] pb-[72px] max-sm:pt-[34px] max-sm:pb-[30px] grid grid-cols-1 lg:grid-cols-[1fr_320px] gap-[26px] lg:gap-[72px] items-end animate-rise">
       <div>
         <h1 className="display t-hero">
-          Creating what I wish existed<span className="red-period">.</span>
+          Design with purpose. Build for impact<span className="red-period">.</span>
         </h1>
 
         <p className="lede mt-[36px] max-sm:mt-[20px]">
