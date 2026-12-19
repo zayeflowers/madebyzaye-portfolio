@@ -17,6 +17,8 @@ export interface WorkCardProps {
   imageHeight?: 'tall' | 'short';
   /** Contain rather than cover — for logo lockups on light plates. */
   contain?: boolean;
+  /** Plate color behind a contained image; white suits logos with a white background. */
+  plate?: 'cream' | 'white';
   external?: boolean;
 }
 
@@ -29,6 +31,7 @@ const WorkCard: React.FC<WorkCardProps> = ({
   placeholder,
   imageHeight = 'tall',
   contain = false,
+  plate = 'cream',
   external = false,
 }) => {
   const slotHeight =
@@ -39,8 +42,8 @@ const WorkCard: React.FC<WorkCardProps> = ({
   const media = imageSrc ? (
     <div
       className={`relative w-full ${slotHeight} ${
-        contain ? 'bg-[color:var(--cream)] p-6' : 'bg-[color:var(--cream)]'
-      }`}
+        plate === 'white' ? 'bg-white' : 'bg-[color:var(--cream)]'
+      } ${contain ? 'p-6' : ''}`}
     >
       {/* Decorative: the card title, inside the same link, already names it.
           Alt text here would have screen readers announce the name twice. */}

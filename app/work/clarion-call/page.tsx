@@ -77,7 +77,7 @@ export default function ClarionCall() {
   return (
     <PageLayout navbarKey="navbar-clarion-call">
       <CaseStudyHero
-        eyebrow="Case study · Community"
+        eyebrow="Case study · Nonprofit"
         title="Clarion Call Baltimore"
         summary="A community resource hub for Black Baltimore: one place for families, youth and elders to find help, and for organizers to keep it current."
         logoSrc="/clarion/logo.png"

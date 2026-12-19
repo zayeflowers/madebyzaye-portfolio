@@ -85,7 +85,7 @@ export default function CatalystSocial() {
   return (
     <PageLayout navbarKey="navbar-catalyst-social">
       <CaseStudyHero
-        eyebrow="Case study · Community"
+        eyebrow="Case study · Startup"
         title="Catalyst Social"
         summary="Small dinners for founders and operators in Baltimore and DC, seated on purpose. I designed the brand and the experience, and built the site and the system that runs the dinners."
         logoSrc="/catalyst/logo.png"
