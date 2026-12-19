@@ -192,6 +192,8 @@ export default function CatalystSocial() {
         </div>
       </section>
 
+      <BuiltWith tools={TOOLS} band="paper" />
+
       <Prose className="pt-[56px] pb-[40px] max-sm:pt-[32px] max-sm:pb-[24px]">
         <h2>Finding the feeling</h2>
         <p>
@@ -332,8 +334,6 @@ export default function CatalystSocial() {
           approved.
         </p>
       </Prose>
-
-      <BuiltWith tools={TOOLS} />
 
       <section className="gutter pt-[56px] pb-[76px] max-sm:pt-[32px] max-sm:pb-[40px]">
         <div className="measure mx-auto flex gap-3 max-sm:gap-[10px] max-sm:flex-col">

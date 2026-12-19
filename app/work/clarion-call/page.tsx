@@ -189,6 +189,8 @@ export default function ClarionCall() {
         </div>
       </section>
 
+      <BuiltWith tools={TOOLS} band="paper" />
+
       <Prose className="pt-[56px] pb-[40px] max-sm:pt-[32px] max-sm:pb-[24px]">
         <h2>A directory people can actually use</h2>
         <p>
@@ -293,8 +295,6 @@ export default function ClarionCall() {
           to the help that already exists around them, built so the community can own it.
         </p>
       </Prose>
-
-      <BuiltWith tools={TOOLS} />
 
       <section className="gutter pt-[56px] pb-[76px] max-sm:pt-[32px] max-sm:pb-[40px]">
         <div className="measure mx-auto flex gap-3 max-sm:gap-[10px] max-sm:flex-col">

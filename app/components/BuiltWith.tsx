@@ -12,12 +12,19 @@ export interface Tool {
 interface BuiltWithProps {
   tools: Tool[];
   label?: string;
+  /** Background band. Use paper when it sits next to a cream section. */
+  band?: 'cream' | 'paper';
 }
 
 /** A case study's stack: each tool, linked, with what it was used for. */
-const BuiltWith: React.FC<BuiltWithProps> = ({ tools, label = 'Built with' }) => {
+const BuiltWith: React.FC<BuiltWithProps> = ({ tools, label = 'Built with', band = 'cream' }) => {
   return (
-    <section className="section band-cream">
+    <section
+      className={`section ${
+        // On paper, the next section's own top padding supplies the gap.
+        band === 'cream' ? 'band-cream' : '!pb-0'
+      }`}
+    >
       <div className="micro-label mb-[24px]">{label}</div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-[28px]">
         {tools.map((tool) => (
