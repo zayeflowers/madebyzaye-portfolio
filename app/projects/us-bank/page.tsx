@@ -26,7 +26,7 @@ export default function USBankProject() {
         summary="A new digital and human experience for Business Banking: one snapshot view of the money, clear navigation to the tools, and outside apps brought into a single interface."
         logoSrc="/usbank.svg"
         meta={[
-          { label: 'Role', value: 'Senior UX Designer' },
+          { label: 'Role', value: 'Senior Designer' },
           { label: 'Client', value: 'US Bank × Publicis Sapient' },
           { label: 'Launched', value: 'February 2023' },
         ]}
@@ -52,7 +52,7 @@ export default function USBankProject() {
                 expect their bank to offer relevant advice.
               </p>
               <p className="body-copy">
-                As Senior UX Designer I led the design of a Business Banking experience
+                As Senior Designer I led the design of a Business Banking experience
                 built around that gap: one snapshot view of the money, clear navigation to
                 the tools, and outside apps integrated into a consistent interface. We
                 tested the vision with nine small business owners, learned where it was
@@ -81,7 +81,7 @@ export default function USBankProject() {
         <h2 id="overview" className="scroll-mt-[24px] !mt-0">
           Role
         </h2>
-        <p>Senior UX Designer</p>
+        <p>Senior Designer</p>
         <p>
           <strong>Overview</strong>: I led the design of a transformative Business Banking
           experience. Aligning with business owners&apos; needs, I ensured clarity,

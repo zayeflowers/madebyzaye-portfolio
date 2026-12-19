@@ -87,7 +87,7 @@ export default function Work() {
           eyebrow="Work"
           title="Twelve years of shipped work"
           redPeriod
-          lede="I lead product design across finance, insurance, hospitality, and media, from AI-powered tools to large-scale claims systems. Always focused on building experiences that feel intuitive and useful."
+          lede="Products that help people make sense of public information, get to the help they need and find each other: election coverage, community resource directories, legally complex forms and AI tools with a human in the loop."
         />
       </div>
 

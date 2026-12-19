@@ -10,7 +10,7 @@ interface Fact {
 }
 
 const FACTS: Fact[] = [
-  { key: 'Based in', value: 'Laurel, Maryland' },
+  { key: 'Based in', value: 'Baltimore / DC' },
   { key: 'Experience', value: '12 years' },
 ];
 
@@ -23,14 +23,16 @@ const Hero: React.FC = () => {
         </h1>
 
         <p className="lede mt-[36px] max-sm:mt-[20px]">
-          Product Design Lead using AI to create meaningful experiences. Twelve
-          years shaping UX at Geico, CNN and Publicis Sapient: complex systems,
-          aligned teams, products that feel personal.
+          I design and build technology that connects people to information,
+          institutions and each other. Twelve years of product design at CNN,
+          GEICO, IHG and Publicis Sapient, from election night to insurance
+          claims. Now building civic, cultural and community tools in Baltimore
+          and DC.
         </p>
 
         <div className="flex gap-3 max-sm:gap-[10px] mt-[38px] max-sm:mt-[24px] max-sm:flex-col">
           <Link className="pill pill--dark" href="/work">
-            Explore my work
+            See the work
           </Link>
           <Link className="pill pill--ghost" href="/about">
             About me
@@ -62,7 +64,7 @@ const Hero: React.FC = () => {
           <div className="fact-k">Status</div>
           <div className="fact-live max-sm:mt-0 max-sm:text-[14px]">
             <span className="dot" />
-            Open to work
+            Open to civic and mission-driven roles
           </div>
         </div>
       </div>
