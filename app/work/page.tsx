@@ -23,6 +23,25 @@ interface Engagement {
 
 const ENGAGEMENTS: Engagement[] = [
   {
+    company: 'Clarion Call Baltimore',
+    logo: '/clarion/wordmark.png',
+    kicker: 'Community · 2026',
+    description:
+      'Chief Digital Officer for a Baltimore community coalition rooted in Black and Pan-Afrikan unity. I designed and built its resource hub: 173 resources in 15 categories with search and a map, a shared events calendar, and a content system the organizers keep current themselves.',
+    href: '/work/clarion-call',
+    linkLabel: 'View case study',
+  },
+  {
+    company: 'Catalyst Social',
+    logo: '/catalyst/logo.png',
+    kicker: 'Community build · 2026',
+    description:
+      'Small founder dinners in Baltimore and DC, co-founded with Nykee and Curtis. I designed and built the site with Claude Code on Vercel: the seating-chart story, a Tally application flow with automatic acknowledgments, and text-message invites now in testing.',
+    href: 'https://www.thecatalystsocial.com',
+    linkLabel: 'Visit thecatalystsocial.com',
+    external: true,
+  },
+  {
     company: 'Before Us',
     logo: '/beforeus/app-icon.svg',
     kicker: 'Product · 2026',

@@ -6,6 +6,13 @@ import WorkCard, { WorkCardProps } from './WorkCard';
 
 const PROJECTS: WorkCardProps[] = [
   {
+    kicker: 'Community · 2026',
+    title: 'Clarion Call Baltimore',
+    description: 'A community resource hub organizers keep current themselves.',
+    href: '/work/clarion-call',
+    imageSrc: '/clarion/home.jpg',
+  },
+  {
     kicker: 'Insurance · 2024',
     title: 'GEICO',
     description: 'Injury intake, redesigned around the moment people need it most.',
@@ -19,12 +26,17 @@ const PROJECTS: WorkCardProps[] = [
     href: '/projects/cnn',
     imageSrc: '/casestudy2.jpg',
   },
+];
+
+const BUILDS: WorkCardProps[] = [
   {
-    kicker: 'Enterprise UX · 2023',
-    title: 'US Bank',
-    description: 'One system across a fragmented product estate.',
-    href: '/projects/us-bank',
-    imageSrc: '/casestudy1.jpg',
+    kicker: 'Community build · 2026',
+    title: 'Catalyst Social',
+    description: 'Founder dinners in Baltimore and DC. Sit next to someone you should know.',
+    href: 'https://www.thecatalystsocial.com',
+    imageSrc: '/catalyst/home.jpg',
+    imageHeight: 'short',
+    external: true,
   },
 ];
 
@@ -35,6 +47,13 @@ const SelectedWork: React.FC = () => {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-[28px]">
         {PROJECTS.map((project) => (
+          <WorkCard key={project.title} {...project} />
+        ))}
+      </div>
+
+      <h3 className="kicker text-white mt-[48px] max-sm:mt-[32px] mb-[18px]">Also building</h3>
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-[28px]">
+        {BUILDS.map((project) => (
           <WorkCard key={project.title} {...project} />
         ))}
       </div>
