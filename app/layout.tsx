@@ -36,14 +36,8 @@ export const metadata: Metadata = {
   },
   description: "Product designer and builder making technology that connects people to information, institutions and each other",
   robots: {
-    index: false,
-    follow: false,
-    nocache: true,
-    googleBot: {
-      index: false,
-      follow: false,
-      noimageindex: true,
-    },
+    index: true,
+    follow: true,
   },
   icons: {
     icon: [
