@@ -10,7 +10,7 @@ const PROJECTS: WorkCardProps[] = [
     title: 'Catalyst Social',
     description: 'Founder dinners in Baltimore and DC. Sit next to someone you should know.',
     href: '/work/catalyst-social',
-    imageSrc: '/catalyst/home.jpg',
+    imageSrc: '/catalyst/card-dinner.webp',
   },
   {
     kicker: 'Nonprofit · 2026',

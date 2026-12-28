@@ -28,7 +28,7 @@ const ENGAGEMENTS: Engagement[] = [
     logo: '/catalyst/logo.png',
     kicker: 'Startup · 2026',
     description:
-      'Small founder dinners in Baltimore and DC. I designed and built the site with Claude Code on Vercel: the seating-chart story, a Tally application flow with automatic acknowledgments, and text-message invites now in testing.',
+      'Small dinners for founders and business owners in Baltimore and DC. I designed the brand and built the site, the system that runs the dinners and the founders’ admin app: members, dinners, invites and payments in one place.',
     href: '/work/catalyst-social',
     linkLabel: 'View case study',
   },
