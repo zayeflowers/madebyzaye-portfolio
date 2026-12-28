@@ -18,9 +18,9 @@ const BLOCKS: NowBlock[] = [
         <Link href="/work/catalyst-social">
           <strong>Catalyst Social</strong>
         </Link>
-        : getting ready for the first founder dinners on January 13 and 27 in
-        Baltimore and DC. The waitlist is open, and text-message invites are built and
-        waiting on carrier approval
+        : taking applications for four January dinners, the 12th and 26th in
+        Baltimore and the 13th and 27th in DC. The founders now run each table from
+        their own admin app
       </>,
       <>
         <Link href="/work/clarion-call">

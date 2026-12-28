@@ -68,9 +68,9 @@ export default function About() {
               <Link href="/work/catalyst-social">
                 <strong>Catalyst Social</strong>
               </Link>
-              , small dinners that seat founders and operators in Baltimore and DC next to
-              people they should know. I&apos;m the product designer, and I built the site and the
-              system that runs the dinners.
+              , small dinners that seat founders and business owners in Baltimore and DC next
+              to people they should know. I&apos;m the product designer, and I built the site, the
+              system that runs the dinners and the founders&apos; admin app.
             </li>
             <li>
               <Link href="/work/clarion-call">
@@ -139,7 +139,7 @@ export default function About() {
       <section className="band-black section">
         <SectionHeading title="Now" meta="What I'm up to" tone="light" />
         <p className="body-copy measure text-[color:var(--paper-70)]">
-          Getting ready for the first Catalyst Social dinners on January 13 and 27,
+          Filling the January tables for Catalyst Social,
           keeping Clarion Call Baltimore&apos;s resource directory current, and
           listening to what people do with Before Us now that it&apos;s on the App Store.
         </p>
